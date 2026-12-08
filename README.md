@@ -1,21 +1,21 @@
-
+<img width="1093" height="1233" alt="image" src="https://github.com/user-attachments/assets/c682cc88-1723-46e3-82f0-0e63c9cc1bee" />
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your Name | Artist</title>
+<title>Kit Beireis | Artist</title>
 
 <!-- CHANGE YOUR FONT AND COLORS HERE -->
 <style>
 :root {
     /* COLORS */
-    --background: #e9e5df;
-    --text-color: #292521;
-    --accent-color: #8b7868;
-    --button-color: #d4cbc0;
-    --button-hover: #a99a89;
-    --content-background: #ded7ce;
+    --background: #851B2D;
+    --text-color: #181145;
+    --accent-color: #D8CAE3;
+    --button-color: #D8CAE3;
+    --button-hover: #18114F;
+    --content-background: #851B2D;
 
     /* FONTS */
     --heading-font: Georgia, serif;
