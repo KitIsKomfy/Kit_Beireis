@@ -125,7 +125,9 @@ footer {
 <header>
  
     <h1>Kit Beireis</h1>
+    
     <div class="artist-title">Artist</div>
+    
 </header>
 
 <nav>
@@ -141,9 +143,96 @@ footer {
     <section id="bio" class="section active">
         <h2>About Me</h2>
         <p>
-            Write your artist biography here. Introduce yourself,
-            describe your artistic background, interests, mediums,
-            and the themes that influence your work.
+          
+<!-- BIO -->
+<section id="bio" class="section">
+
+    <h2>About the Artist</h2>
+
+    <div class="bio-layout">
+
+        <!-- ARTIST IMAGE -->
+        <div class="bio-image">
+            <img src="images/artist-photo.jpg"
+                 alt="Portrait of Kit Beireis">
+        </div>
+
+        <!-- ARTIST STATEMENT -->
+        <div class="bio-text">
+
+            <h3>Artist Statement</h3>
+
+            <p>
+                When it comes to my art, I have always had my own style.
+                In my two-dimensional mediums like digital and acrylic,
+                I attempt to create pieces that come off as gritty or
+                maximalist, often with bolder, cool-toned palettes.
+                In recent years, my art has been filled with imagery of
+                fruit and flowers associated with religious iconography
+                that comes back to my childhood, where I turned going to
+                church into a dedicated time slot to draw. But as I've
+                gotten older, queerness has taken this imagery and turned
+                it into a more somber angle focused on shame and renewal.
+            </p>
+
+            <p>
+                I attribute my first spark for art to my fifth-grade
+                language arts class, where my teacher let free time be
+                for reading or writing, and I spent much of my free time
+                writing and making small comics as my outlet. My writing
+                over the years is something that I've used as an outlet
+                to reflect and air out my emotions, intrusive thoughts,
+                and fears with dark themes laced with psychological horror
+                or a sense of impending doom. Storytelling has been a
+                consistent backbone to what has made me a creative being,
+                something that's led me to take up heavy narratives
+                with my art.
+            </p>
+
+        </div>
+
+    </div>
+
+/* BIO SECTION */
+
+.bio-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.bio-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+.bio-text h3 {
+    font-family: var(--heading-font);
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.bio-text p {
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 650px) {
+    .bio-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .bio-image {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+}
+ 
+</section>
+
         </p>
     </section>
 
